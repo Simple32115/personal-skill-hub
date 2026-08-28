@@ -61,7 +61,7 @@
 - 用 Maven 多模块
 - 用 Spring Boot 作为启动与 Web 容器基础
 - 基础包默认使用 `com.data1.*`
-- 不默认绑定私有 parent、公司内部 BOM、内部 starter
+- 不默认绑定私有 parent、组织内 BOM、内部 starter
 - 默认不接 MQ、Redis、注册中心
 
 ### Lombok 策略
@@ -103,7 +103,7 @@
 
 ## 5. 生成后建议立刻补的内容
 
-- 替换公司统一 parent/BOM
+- 替换统一 parent/BOM
 - 增加代码格式化、检查和 CI 约束
 - 明确首个业务域名称，替换示例 `health` 包
 - 确认 `backend-cola-dev` 已被初始化到当前 AI Coding 工具对应的项目 skills 目录

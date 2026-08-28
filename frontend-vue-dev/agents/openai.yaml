@@ -1,4 +1,4 @@
 interface:
   display_name: "Vue 前端开发"
-  short_description: "按公司现有 Vue 项目规范开发页面、接口、路由和状态管理"
+  short_description: "按现有 Vue 项目规范开发页面、接口、路由和状态管理"
   default_prompt: "Use $frontend-vue-dev to implement or modify a company Vue frontend feature following the existing project conventions."

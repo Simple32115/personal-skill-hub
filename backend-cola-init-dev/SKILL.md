@@ -57,7 +57,7 @@ description: 为基于阿里 COLA 分层思想的 Java 服务端新项目提供�
 - 默认按 `<cola-backend-app>` 的 Logback 配置体系生成日志配置（`logback-spring.xml` + 5 个子配置），包含 traceId/spanId 全链路追踪格式和多 profile 日志级别
 - POJO 类默认使用 Lombok（`@Data`、`@NoArgsConstructor`、`@AllArgsConstructor`），减少样板代码
 - 默认引入 JDBC 依赖和 p6spy 数据库配置，启动类排除 `DataSourceAutoConfiguration`；dev profile 通过 `@Profile(“dev”)` 的 `DevDataSourceConfig` 激活数据库连接
-- 生成的是 COLA 风格分层骨架，不强绑定某个公司私有 parent、BOM 或中间件栈；若用户仓库已有统一 parent/BOM，生成后再替换
+- 生成的是 COLA 风格分层骨架，不强绑定某个私有 parent、BOM 或中间件栈；若用户仓库已有统一 parent/BOM，生成后再替换
 
 ## Run The Scaffold Script
 
@@ -112,7 +112,7 @@ py -3 scripts/render_cola_scaffold.py ^
 - 若团队有统一 parent/BOM、COLA 组件版本、代码规范插件、数据库组件，补到根 `pom.xml`
 - 确认 `backend-cola-dev` 已按当前 AI Coding 工具安装到目标项目对应 skill 目录，后续新需求默认走这个 skill
 - 若项目需要 MyBatis-Plus、OpenFeign、Redis、Mongo、MQ、Camunda 等，再按实际技术栈扩展，不要在初始化阶段全部塞满
-- 如果用户要求“基于现有公司脚手架”，优先迁移已有 parent 和基础依赖，而不是坚持这个 skill 的默认模板
+- 如果用户要求“基于现有团队脚手架”，优先迁移已有 parent 和基础依赖，而不是坚持这个 skill 的默认模板
 
 ## Do Not
 

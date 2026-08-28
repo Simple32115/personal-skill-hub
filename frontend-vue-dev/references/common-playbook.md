@@ -2,7 +2,7 @@
 
 ## Stack Detection
 
-先用下面这张表判断目标项目属于哪种公司内 Vue 骨架：
+先用下面这张表判断目标项目属于哪种常见 Vue 骨架：
 
 | 识别点 | `<vite-admin-web>` 型 | `<vue-cli-admin-web>` 型 |
 | --- | --- | --- |
