@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backend API Dev"
+  short_description: "处理后端 API 任务分流与交付，轻量改动直做，设计类任务切到 Task Pack"
+  default_prompt: "Use $backend-api-dev to assess this Spring Boot / MyBatis-Plus backend task, apply project constraints, and switch to $backend-task-pack immediately if any design document or task breakdown is needed."

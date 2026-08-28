@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backend Task Pack"
+  short_description: "从已确认设计文档拆内部执行包，统一任务卡、验证矩阵和证据要求"
+  default_prompt: "Use $backend-task-pack to turn this approved backend design document into an internal execution pack with task plan, task cards, review summary, and verification matrix."

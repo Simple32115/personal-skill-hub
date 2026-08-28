@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross App Fullstack Init Dev"
+  short_description: "两步初始化 AI 全栈跨应用协同仓，生成应用清单模板并完善协调文档"
+  default_prompt: "Use $cross-app-fullstack-init-dev to scaffold a new AI fullstack coordination repository in two stages."

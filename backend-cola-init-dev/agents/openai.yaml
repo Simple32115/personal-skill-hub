@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backend COLA Init Dev"
+  short_description: "为基于阿里 COLA 的新后端项目提供初始化脚手架、模块骨架与生成指引"
+  default_prompt: "Use -cola-init-dev to scaffold a new COLA-style backend project in this workspace."

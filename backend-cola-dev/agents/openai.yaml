@@ -1,0 +1,4 @@
+interface:
+  display_name: "Backend COLA Dev"
+  short_description: "为通用阿里 COLA 多模块 Java 后端项目提供设计、实现与落点指导"
+  default_prompt: "使用 $backend-cola-dev 为当前仓库设计并实现一个 COLA 风格的后端变更。"

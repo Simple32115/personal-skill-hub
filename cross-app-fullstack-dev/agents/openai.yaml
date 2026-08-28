@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨应用全栈开发"
+  short_description: "编排异构多应用的技术栈画像、契约审查、依赖拓扑、子 skill 路由与多制品协同"
+  default_prompt: "使用 $cross-app-fullstack-dev 协调一个涉及多个异构应用的需求，先读取 README、扫描应用分支并识别技术栈，再按阶段模板输出系统拓扑、契约审查、实施确认、子 skill 路由和多制品依赖策略。"

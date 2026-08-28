@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD Gen Cross App Fullstack"
+  short_description: "Create AI-ready cross-app fullstack PRDs"
+  default_prompt: "Use this skill to turn product ideas, screenshots, and existing coordination repo knowledge into an AI-friendly PRD draft, then promote it to prd/<version> after product confirmation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vue Project Init Dev"
+  short_description: "为全新 Vue 项目提供初始化脚手架、基线选型与生成指引"
+  default_prompt: "Use $frontend-vue-init-dev to scaffold a new Vue 3 project with the right baseline choices for this workspace."
